@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rivals TCG · Pokémon & One Piece singles, slabs & sealed</title>
+<meta name="description" content="Shop Rivals TCG: Pokémon and One Piece singles, graded slabs and sealed product. Live stock, prices from market value, USPS shipping and pickup at our shows.">
+<meta name="theme-color" content="#1B2A3A">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C8261A'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' font-weight='bold' text-anchor='middle' fill='%23F6E2BD'%3ER%3C/text%3E%3C/svg%3E">
+<style>html,body{margin:0;height:100%;background:#1B2A3A;overflow:hidden}iframe{position:fixed;inset:0;width:100%;height:100%;border:0}</style>
+</head><body>
+<!-- Rivals TCG: shows the shop (Google Apps Script web app) full-screen at www.rivals-tcg.com -->
+<iframe id="shop" title="Rivals TCG shop" allow="clipboard-write; payment"></iframe>
+<noscript><p style="color:#fff;font:16px Arial;padding:20px">Please turn on JavaScript, or open the shop directly: <a style="color:#F6E2BD" href="https://script.google.com/macros/s/AKfycbwogdbrHjltmNaMTood17vGVShVvC4GL34C7w8ibrGjWlFgxd5ohcnyJCc0EHOz4D9j3Q/exec">Rivals TCG shop</a></p></noscript>
+<script>
+(function () {
+  var SHOP = 'https://script.google.com/macros/s/AKfycbwogdbrHjltmNaMTood17vGVShVvC4GL34C7w8ibrGjWlFgxd5ohcnyJCc0EHOz4D9j3Q/exec';
+  // pass simple link options (?paid=…, ?offer=…&k=…) through to the shop
+  var q = new URLSearchParams(location.search), out = new URLSearchParams();
+  q.forEach(function (v, k) { if (/^[a-z]{1,12}$/.test(k)) out.set(k, v.slice(0, 80)); });
+  var s = out.toString();
+  document.getElementById('shop').src = SHOP + (s ? '?' + s : '');
+})();
+</script>
+</body></html>
